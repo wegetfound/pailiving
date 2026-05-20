@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Pai Living</title>
+  <meta name="description" content="Privacy Policy for Pai Living Co., Ltd. How we collect, use, and protect your personal information." />
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href="https://pailiving.com/privacy/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --night:  #0b1610;
+      --forest: #152a1e;
+      --moss:   #1e3d2b;
+      --fern:   #2d6645;
+      --sage:   #4a9466;
+      --mist:   #8ec4a4;
+      --cream:  #f6f0e7;
+      --parch:  #ece3d3;
+      --warm:   #d4b896;
+      --gold:   #c07c2e;
+      --amber:  #d9913a;
+      --white:  #fdfaf5;
+    }
+
+    html { font-size: 16px; scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      background: var(--night);
+      color: var(--cream);
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+
+    a { color: var(--amber); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── NAV BAR ── */
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 40px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      position: sticky;
+      top: 0;
+      background: var(--night);
+      z-index: 10;
+    }
+
+    .nav-logo {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--cream);
+      letter-spacing: 0.5px;
+    }
+
+    .nav-logo em { font-style: italic; color: var(--amber); }
+
+    .nav-back {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--mist);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s;
+      text-decoration: none;
+    }
+
+    .nav-back:hover { color: var(--cream); text-decoration: none; }
+
+    /* ── PAGE ── */
+    .page {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 64px 40px 96px;
+    }
+
+    .page-tag {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--fern);
+      display: block;
+      margin-bottom: 16px;
+    }
+
+    .page-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(36px, 5vw, 54px);
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--cream);
+      margin-bottom: 12px;
+    }
+
+    .page-date {
+      font-size: 13px;
+      color: var(--mist);
+      margin-bottom: 48px;
+      opacity: 0.7;
+    }
+
+    /* ── CONTENT ── */
+    .policy-body h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      font-weight: 600;
+      color: var(--cream);
+      margin-top: 48px;
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .policy-body h2:first-child { margin-top: 0; }
+
+    .policy-body p {
+      font-size: 16px;
+      line-height: 1.85;
+      color: rgba(246,240,231,0.82);
+      margin-bottom: 16px;
+      font-weight: 300;
+    }
+
+    .policy-body ul {
+      list-style: none;
+      margin: 0 0 16px 0;
+      padding: 0;
+    }
+
+    .policy-body ul li {
+      font-size: 16px;
+      line-height: 1.85;
+      color: rgba(246,240,231,0.82);
+      font-weight: 300;
+      padding-left: 20px;
+      position: relative;
+      margin-bottom: 8px;
+    }
+
+    .policy-body ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--fern);
+    }
+
+    .policy-body strong {
+      color: var(--cream);
+      font-weight: 600;
+    }
+
+    .policy-body a {
+      color: var(--amber);
+    }
+
+    .highlight-box {
+      background: rgba(45,102,69,0.15);
+      border: 1px solid rgba(45,102,69,0.35);
+      border-radius: 6px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+
+    .highlight-box p {
+      margin-bottom: 0;
+    }
+
+    /* ── FOOTER ── */
+    .page-footer {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .page-footer-copy {
+      font-size: 13px;
+      color: rgba(246,240,231,0.4);
+    }
+
+    .page-footer-back {
+      font-size: 13px;
+      color: var(--amber);
+      font-weight: 500;
+    }
+
+    @media (max-width: 600px) {
+      .nav { padding: 16px 20px; }
+      .page { padding: 48px 20px 80px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-logo">Pai <em>Living</em></div>
+    <a href="/" class="nav-back">← Back to pailiving.com</a>
+  </nav>
+
+  <main class="page">
+    <span class="page-tag">Legal</span>
+    <h1 class="page-title">Privacy Policy</h1>
+    <p class="page-date">Effective date: 7 May 2026 &nbsp;·&nbsp; Pai Living Co., Ltd.</p>
+
+    <div class="policy-body">
+
+      <div class="highlight-box">
+        <p>We keep this simple: we collect only what we need to help you, we do not sell or share it, and you can ask us to delete it at any time by emailing <a href="mailto:ying@pailiving.com">ying@pailiving.com</a>.</p>
+      </div>
+
+      <h2>1. Who We Are</h2>
+      <p>
+        Pai Living Co., Ltd. operates <strong>pailiving.com</strong>, <strong>paioffgrid.com</strong>, and
+        <strong>pailandsolutions.com</strong>. Our contact address is Pai, Mae Hong Son Province, Thailand.
+        Our data contact is <a href="mailto:ying@pailiving.com">ying@pailiving.com</a>.
+      </p>
+      <p>
+        This policy applies to personal information you provide when using our websites or contacting us.
+        It is written in compliance with Thailand's Personal Data Protection Act B.E. 2562 (PDPA).
+      </p>
+
+      <h2>2. What Information We Collect</h2>
+      <p>We collect information only when you actively submit it to us:</p>
+      <ul>
+        <li><strong>Free Guide request:</strong> your name and email address, used to deliver the guide PDF and send one follow-up email.</li>
+        <li><strong>Consultation request:</strong> your name, email address, WhatsApp/phone number (optional), nationality, your stated interests, and any message you write. Used to respond to your enquiry.</li>
+        <li><strong>WhatsApp or Line messages:</strong> if you contact us directly, message content is retained in those apps according to their own privacy policies.</li>
+      </ul>
+      <p>
+        We do not collect payment information, identification documents, or any sensitive personal data
+        (as defined by PDPA) through this website.
+      </p>
+
+      <h2>3. How We Use Your Information</h2>
+      <ul>
+        <li>To send you the resource you requested (the free guide PDF)</li>
+        <li>To respond to your consultation enquiry</li>
+        <li>To follow up on an ongoing project or service engagement</li>
+        <li>To improve the website through anonymised analytics (see Section 5)</li>
+      </ul>
+      <p>
+        We do not use your information for automated decision-making, profiling, or unsolicited
+        commercial marketing. If you sign up for the free guide, you may receive a small number of
+        follow-up emails about our services. You can unsubscribe from these at any time.
+      </p>
+
+      <h2>4. Legal Basis for Processing</h2>
+      <p>
+        Under Thailand's PDPA, we process your personal data on the basis of <strong>your consent</strong>
+        (given when you submit a form) and our <strong>legitimate interests</strong> in responding to
+        business enquiries. You may withdraw consent at any time by emailing us.
+      </p>
+
+      <h2>5. Third-Party Services</h2>
+      <p>We use two third-party processors that may receive your data:</p>
+      <ul>
+        <li>
+          <strong>Formspree (formspree.io):</strong> Processes and forwards form submissions to our email.
+          Formspree is GDPR-compliant and does not use your data for any other purpose. See their privacy
+          policy at <a href="https://formspree.io/legal/privacy-policy" target="_blank" rel="noopener noreferrer">formspree.io/legal/privacy-policy</a>.
+        </li>
+        <li>
+          <strong>Google Analytics (GA4):</strong> We use anonymised analytics to understand how visitors
+          use our website (page views, session length, device type). IP addresses are anonymised.
+          No personally identifiable information is sent to Google Analytics.
+          See Google's policy at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.
+        </li>
+      </ul>
+      <p>
+        We do not use Facebook Pixel, retargeting networks, or any other tracking tools beyond those
+        listed above. We do not sell, rent, or share your personal data with any third party for
+        their own marketing purposes.
+      </p>
+
+      <h2>6. Data Retention</h2>
+      <p>
+        We retain your contact information for as long as we have an active client relationship
+        with you, or for a maximum of three years after your last contact, whichever is shorter.
+        You may request deletion at any time (see Section 7).
+      </p>
+
+      <h2>7. Your Rights (PDPA)</h2>
+      <p>Under Thailand's Personal Data Protection Act, you have the right to:</p>
+      <ul>
+        <li><strong>Access</strong> — request a copy of the personal data we hold about you</li>
+        <li><strong>Correction</strong> — ask us to correct inaccurate data</li>
+        <li><strong>Deletion</strong> — ask us to delete your data</li>
+        <li><strong>Withdraw consent</strong> — stop receiving emails or follow-ups from us</li>
+        <li><strong>Portability</strong> — receive your data in a common electronic format</li>
+        <li><strong>Object</strong> — object to processing based on legitimate interests</li>
+      </ul>
+      <p>
+        To exercise any of these rights, email <a href="mailto:ying@pailiving.com">ying@pailiving.com</a>
+        with the subject line "Data Request". We will respond within 30 days.
+      </p>
+
+      <h2>8. Cookies</h2>
+      <p>
+        Our website uses one first-party cookie (<code>pailiving-lang</code>) to remember your
+        language preference. This cookie contains no personal information and is not used for
+        advertising or tracking.
+      </p>
+      <p>
+        Google Analytics sets its own cookies (<code>_ga</code>, <code>_ga_*</code>) to distinguish
+        users for anonymised analytics. These cookies do not identify you personally.
+      </p>
+      <p>
+        We do not use advertising cookies, social media tracking pixels, or third-party marketing
+        cookies of any kind.
+      </p>
+
+      <h2>9. Security</h2>
+      <p>
+        Form submissions are transmitted over HTTPS and processed by Formspree on
+        GDPR-compliant infrastructure. We do not store raw form submission data on our
+        own servers. Email correspondence is stored in standard protected email accounts.
+      </p>
+
+      <h2>10. Children</h2>
+      <p>
+        Our services are directed at adults. We do not knowingly collect personal data from
+        anyone under the age of 18. If you believe we have inadvertently received data from
+        a minor, please contact us immediately and we will delete it.
+      </p>
+
+      <h2>11. Changes to This Policy</h2>
+      <p>
+        We may update this policy from time to time. The effective date at the top of this
+        page will reflect the most recent revision. Material changes will be communicated
+        by updating the date. Continued use of our website after an update constitutes
+        acceptance of the revised policy.
+      </p>
+
+      <h2>12. Contact</h2>
+      <p>
+        For any privacy-related question or request, contact us at:<br />
+        <strong>Email:</strong> <a href="mailto:ying@pailiving.com">ying@pailiving.com</a><br />
+        <strong>WhatsApp:</strong> <a href="https://wa.me/66922864775">+66 92 286 4775</a><br />
+        <strong>Address:</strong> Pai Living Co., Ltd., Pai, Mae Hong Son Province, Thailand
+      </p>
+
+    </div><!-- /.policy-body -->
+
+    <div class="page-footer">
+      <span class="page-footer-copy">© 2026 Pai Living Co., Ltd.</span>
+      <a href="/" class="page-footer-back">← Return to pailiving.com</a>
+    </div>
+
+  </main>
+
+</body>
+</html>

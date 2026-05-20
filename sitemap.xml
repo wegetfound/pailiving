@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://pailiving.com/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/"/>
+    <image:image>
+      <image:loc>https://pailiving.com/hero.webp</image:loc>
+      <image:title>Modern off-grid home in Pai with rooftop solar and infinity pool</image:title>
+      <image:caption>Modern off-grid home with rooftop solar panels and infinity pool overlooking the green mountains and river of the Pai valley, Northern Thailand</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pailiving.com/hero2.webp</image:loc>
+      <image:title>Hillside Pai home at golden hour with solar panels</image:title>
+      <image:caption>Hillside Pai home at golden hour with solar panels on the roof, terrace and pool above the Pai river valley</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pailiving.com/hero3.webp</image:loc>
+      <image:title>Open-plan modern home with solar power, sunset over Mae Hong Son mountains</image:title>
+      <image:caption>Open-plan modern home with solar power on the roof, terrace and pool, dramatic sunset over the mountains of Mae Hong Son</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pailiving.com/og-image.jpg</image:loc>
+      <image:title>Pai Living — Land, Solar and Water Wells in Northern Thailand</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pailiving.com/th/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/"/>
+    <image:image>
+      <image:loc>https://pailiving.com/hero.webp</image:loc>
+      <image:title>บ้านออฟกริดสมัยใหม่ในปายพร้อมแผงโซลาร์และสระว่ายน้ำขอบไร้ขอบ</image:title>
+      <image:caption>บ้านออฟกริดสมัยใหม่พร้อมแผงโซลาร์เซลล์บนหลังคาและสระว่ายน้ำขอบไร้ขอบ มองเห็นภูเขาเขียวและแม่น้ำในหุบเขาปาย ภาคเหนือของไทย</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pailiving.com/hero2.webp</image:loc>
+      <image:title>บ้านบนเนินเขาในปายช่วงพระอาทิตย์ตกพร้อมแผงโซลาร์</image:title>
+      <image:caption>บ้านบนเนินเขาในปายช่วงพระอาทิตย์ตก แผงโซลาร์บนหลังคา ระเบียงและสระว่ายน้ำเหนือหุบเขาแม่น้ำปาย</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pailiving.com/hero3.webp</image:loc>
+      <image:title>บ้านสมัยใหม่แบบเปิดโล่ง พระอาทิตย์ตกเหนือภูเขาแม่ฮ่องสอน</image:title>
+      <image:caption>บ้านสมัยใหม่แบบเปิดโล่ง พลังงานแสงอาทิตย์บนหลังคา ระเบียงและสระว่ายน้ำ พระอาทิตย์ตกอันงดงามเหนือภูเขาแม่ฮ่องสอน</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://pailiving.com/privacy/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://pailiving.com/blog/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/th/blog/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.65</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/blog/living-in-pai-thailand-foreigner-guide/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/living-in-pai-thailand-foreigner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/living-in-pai-thailand-foreigner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/living-in-pai-thailand-foreigner-guide/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/th/blog/living-in-pai-thailand-foreigner-guide/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/living-in-pai-thailand-foreigner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/living-in-pai-thailand-foreigner-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/living-in-pai-thailand-foreigner-guide/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/blog/build-house-pai-thailand-costs/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/build-house-pai-thailand-costs/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/build-house-pai-thailand-costs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/build-house-pai-thailand-costs/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/th/blog/build-house-pai-thailand-costs/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/build-house-pai-thailand-costs/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/build-house-pai-thailand-costs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/build-house-pai-thailand-costs/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/blog/foreigner-land-ownership-thailand/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/foreigner-land-ownership-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/foreigner-land-ownership-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/foreigner-land-ownership-thailand/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/th/blog/foreigner-land-ownership-thailand/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/foreigner-land-ownership-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/foreigner-land-ownership-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/foreigner-land-ownership-thailand/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/blog/off-grid-solar-cost-pai-thailand/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/off-grid-solar-cost-pai-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/off-grid-solar-cost-pai-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/off-grid-solar-cost-pai-thailand/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/th/blog/off-grid-solar-cost-pai-thailand/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/off-grid-solar-cost-pai-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/off-grid-solar-cost-pai-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/off-grid-solar-cost-pai-thailand/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/blog/water-well-drilling-pai-mae-hong-son/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/water-well-drilling-pai-mae-hong-son/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/water-well-drilling-pai-mae-hong-son/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/water-well-drilling-pai-mae-hong-son/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/th/blog/water-well-drilling-pai-mae-hong-son/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/water-well-drilling-pai-mae-hong-son/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/water-well-drilling-pai-mae-hong-son/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/water-well-drilling-pai-mae-hong-son/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/blog/thai-company-nominee-trap-2026/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/thai-company-nominee-trap-2026/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/thai-company-nominee-trap-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/thai-company-nominee-trap-2026/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/th/blog/thai-company-nominee-trap-2026/</loc>
+    <lastmod>2026-05-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/thai-company-nominee-trap-2026/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/thai-company-nominee-trap-2026/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/thai-company-nominee-trap-2026/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/blog/usufruct-rights-thailand/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/usufruct-rights-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/usufruct-rights-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/usufruct-rights-thailand/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/th/blog/usufruct-rights-thailand/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/usufruct-rights-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/usufruct-rights-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/usufruct-rights-thailand/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/blog/thai-land-title-deeds-chanote-nor-sor-explained/</loc>
+    <lastmod>2026-05-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/thai-land-title-deeds-chanote-nor-sor-explained/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/thai-land-title-deeds-chanote-nor-sor-explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/thai-land-title-deeds-chanote-nor-sor-explained/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/th/blog/thai-land-title-deeds-chanote-nor-sor-explained/</loc>
+    <lastmod>2026-05-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/thai-land-title-deeds-chanote-nor-sor-explained/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/thai-land-title-deeds-chanote-nor-sor-explained/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/thai-land-title-deeds-chanote-nor-sor-explained/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/blog/superficies-right-thailand/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/superficies-right-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/superficies-right-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/superficies-right-thailand/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/th/blog/superficies-right-thailand/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/superficies-right-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/superficies-right-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/superficies-right-thailand/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/blog/retire-pai-thailand/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/retire-pai-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/retire-pai-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/retire-pai-thailand/"/>
+  </url>
+  <url>
+    <loc>https://pailiving.com/th/blog/retire-pai-thailand/</loc>
+    <lastmod>2026-05-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pailiving.com/blog/retire-pai-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://pailiving.com/th/blog/retire-pai-thailand/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pailiving.com/blog/retire-pai-thailand/"/>
+  </url>
+</urlset>

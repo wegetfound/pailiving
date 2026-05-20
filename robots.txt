@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+# OpenAI — OAI-SearchBot sends real traffic via ChatGPT Search (111:1 crawl-to-refer ratio)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity — 21.87 sources/response, highest citation volume of any AI engine
+User-agent: PerplexityBot
+Allow: /
+
+# Google AI Overviews
+User-agent: Google-Extended
+Allow: /
+
+# Bing — powers 87% of ChatGPT's knowledge backbone
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://pailiving.com/sitemap.xml
