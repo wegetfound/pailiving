@@ -1,9 +1,23 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
-  "routes": [
-    { "src": "/guide/(.*)\\.php", "dest": "/guide/$1.php" },
-    { "handle": "filesystem" },
-    { "src": "/(.*)", "dest": "/$1/index.html", "status": 200 }
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{"type": "host", "value": "pailiving.vercel.app"}],
+      "destination": "https://pailiving.com/:path*",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {"key": "X-Content-Type-Options", "value": "nosniff"},
+        {"key": "X-Frame-Options", "value": "SAMEORIGIN"},
+        {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"},
+        {"key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()"}
+      ]
+    }
   ]
 }

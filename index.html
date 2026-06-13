@@ -10,6 +10,7 @@
     <meta name="keywords" content="Pai Thailand land lease foreigner, buy land Thailand foreigner, 30 year lease Thailand, solar system Pai Thailand, off grid Thailand expat, retire northern Thailand, build house Thailand foreigner, Mae Hong Son property, water well Pai, usufruct Thailand, superficies Thailand, expat land Thailand, off-grid living Thailand, Pai property, land lease Chiang Mai, foreigner property rights Thailand" />
     <meta name="author" content="Pai Living Co., Ltd." />
     <link rel="canonical" href="https://pailiving.com/" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 
     <!-- Geo targeting -->
     <meta name="geo.region" content="TH-58" />
@@ -56,9 +57,19 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
-    <!-- Preload hero image for faster LCP -->
-    <link rel="preload" as="image" href="/hero.webp" media="(min-width: 901px)" />
-    <link rel="preload" as="image" href="/hero-mobile.webp" media="(max-width: 900px)" />
+    <!-- Preload hero video for faster LCP -->
+    <link rel="preload" as="video" type="video/mp4" href="/assets/pailiving_hero.mp4" />
+    <!-- Hero video fills the carousel slot exactly like the old hero <img> -->
+    <style>
+      .hero-bg-img video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center center;
+      }
+    </style>
 
     <!-- Structured data: @graph — WebSite + WebPage + Organization + LocalBusiness + FAQPage -->
     <script type="application/ld+json">
@@ -274,5 +285,18 @@
   </head>
   <body>
     <div id="root"></div>
+    <nav aria-label="Site articles" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">
+      <a href="/blog/living-in-pai-thailand-foreigner-guide/">Living in Pai Thailand as a Foreigner</a>
+      <a href="/blog/build-house-pai-thailand-costs/">Build a House in Pai Thailand — Costs Guide</a>
+      <a href="/blog/foreigner-land-ownership-thailand/">Foreigner Land Ownership Thailand</a>
+      <a href="/blog/off-grid-solar-cost-pai-thailand/">Off-Grid Solar Cost Pai Thailand</a>
+      <a href="/blog/water-well-drilling-pai-mae-hong-son/">Water Well Drilling Pai Mae Hong Son</a>
+      <a href="/blog/thai-company-nominee-trap-2026/">Thai Company Nominee Trap 2026</a>
+      <a href="/blog/usufruct-rights-thailand/">Usufruct Rights Thailand</a>
+      <a href="/blog/superficies-right-thailand/">Superficies Right Thailand</a>
+      <a href="/blog/thai-land-title-deeds-chanote-nor-sor-explained/">Thai Land Title Deeds Explained</a>
+      <a href="/blog/retire-pai-thailand/">Retire in Pai Thailand</a>
+      <a href="/blog/">All Guides</a>
+    </nav>
   </body>
 </html>
